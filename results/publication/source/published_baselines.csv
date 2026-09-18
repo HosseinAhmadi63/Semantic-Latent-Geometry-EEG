@@ -1,0 +1,31 @@
+method,modality,mean_percent,sd_percent,source,protocol
+EEGNet,pictorial,79.1,3.4,Applied Sciences 2026 Table S1,published reference
+ConvNet,pictorial,83.9,5.1,Applied Sciences 2026 Table S1,published reference
+CapsNet,pictorial,83.7,6.9,Applied Sciences 2026 Table S1,published reference
+S3T,pictorial,86.3,9.2,Applied Sciences 2026 Table S1,published reference
+ConvNeXt,pictorial,90.2,5.4,Applied Sciences 2026 Table S1,published reference
+MTCA-CapsNet,pictorial,90.8,5.5,Applied Sciences 2026 Table S1,published reference
+Conformer,pictorial,88.7,6.1,Applied Sciences 2026 Table S1,published reference
+LMDA-Net,pictorial,91.2,5.9,Applied Sciences 2026 Table S1,published reference
+STCapsNet,pictorial,94.9,5.2,Applied Sciences 2026 Table S1,published reference
+This study,pictorial,96.9,0.9,Applied Sciences 2026 Table S1,published reference
+EEGNet,orthographic,77.7,4.5,Applied Sciences 2026 Table S2,published reference
+ConvNet,orthographic,81.1,6.7,Applied Sciences 2026 Table S2,published reference
+CapsNet,orthographic,82.5,5.6,Applied Sciences 2026 Table S2,published reference
+S3T,orthographic,84.3,9.5,Applied Sciences 2026 Table S2,published reference
+ConvNeXt,orthographic,87.3,6.7,Applied Sciences 2026 Table S2,published reference
+MTCA-CapsNet,orthographic,89.8,6.0,Applied Sciences 2026 Table S2,published reference
+Conformer,orthographic,85.9,7.7,Applied Sciences 2026 Table S2,published reference
+LMDA-Net,orthographic,89.5,7.4,Applied Sciences 2026 Table S2,published reference
+STCapsNet,orthographic,93.3,6.1,Applied Sciences 2026 Table S2,published reference
+This study,orthographic,96.3,1.1,Applied Sciences 2026 Table S2,published reference
+EEGNet,audio,63.6,3.9,Applied Sciences 2026 Table S3,published reference
+ConvNet,audio,64.1,4.1,Applied Sciences 2026 Table S3,published reference
+CapsNet,audio,71.5,2.4,Applied Sciences 2026 Table S3,published reference
+S3T,audio,70.7,5.0,Applied Sciences 2026 Table S3,published reference
+ConvNeXt,audio,75.5,5.0,Applied Sciences 2026 Table S3,published reference
+MTCA-CapsNet,audio,75.8,5.4,Applied Sciences 2026 Table S3,published reference
+Conformer,audio,72.3,5.1,Applied Sciences 2026 Table S3,published reference
+LMDA-Net,audio,74.3,4.4,Applied Sciences 2026 Table S3,published reference
+STCapsNet,audio,79.1,5.4,Applied Sciences 2026 Table S3,published reference
+This study,audio,88.9,2.2,Applied Sciences 2026 Table S3,published reference

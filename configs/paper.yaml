@@ -1,0 +1,165 @@
+project:
+  name: Semantic Latent Geometry EEG
+  package: slg_eeg
+  version: 1.0.0
+  profile: paper
+  repository: https://github.com/HosseinAhmadi63/Semantic-Latent-Geometry-EEG
+  article:
+    title: Semantic Latent Geometry Reveals Imagination-Perception Structure in EEG
+    authors: [Hossein Ahmadi, Martina Impagnatiello, Luca Mesin]
+    journal: Applied Sciences
+    year: 2026
+    volume: 16
+    issue: 2
+    article_number: 661
+    doi: 10.3390/app16020661
+seed: 42
+device: auto
+deterministic: true
+paths:
+  data_raw: data/openneuro
+  data_processed: data/processed
+  runs: results/runs/paper
+  publication_source: results/publication/source
+  publication_generated: results/publication/generated
+  verification: results/verification
+dataset:
+  source: openneuro
+  accession: ds004306
+  snapshot: 1.0.1
+  doi: 10.18112/openneuro.ds004306.v1.0.1
+  include:
+    - derivatives/preprocessed
+    - participants.tsv
+    - dataset_description.json
+    - sub-*/ses-*/eeg/*_events.tsv
+    - sub-*/ses-*/eeg/*_channels.tsv
+    - sub-*/ses-*/eeg/*_eeg.json
+  object_manifest: data/openneuro_preprocessed_manifest.csv
+  expected_eeg_channels: 124
+  recordings:
+    - {subject: 3, session: 3, subject_session: "3_3"}
+    - {subject: 8, session: 3, subject_session: "8_3"}
+    - {subject: 10, session: 1, subject_session: "10_1"}
+    - {subject: 11, session: 1, subject_session: "11_1"}
+    - {subject: 12, session: 1, subject_session: "12_1"}
+    - {subject: 12, session: 2, subject_session: "12_2"}
+    - {subject: 13, session: 1, subject_session: "13_1"}
+    - {subject: 14, session: 1, subject_session: "14_1"}
+    - {subject: 14, session: 2, subject_session: "14_2"}
+    - {subject: 15, session: 1, subject_session: "15_1"}
+    - {subject: 15, session: 2, subject_session: "15_2"}
+    - {subject: 16, session: 1, subject_session: "16_1"}
+    - {subject: 17, session: 1, subject_session: "17_1"}
+    - {subject: 18, session: 1, subject_session: "18_1"}
+    - {subject: 19, session: 1, subject_session: "19_1"}
+preprocessing:
+  sampling_rate_hz: 128
+  lowpass_hz: 45
+  filter_method: fir
+  filter_phase: zero-double
+  window_seconds: 1
+  overlap_fraction: 0.5
+  gaussian_noise_std: 0.01
+  normalization: train_fold_channel_zscore
+  phases:
+    perception:
+      label: 0
+      pictorial_seconds: 3
+      orthographic_seconds: 3
+      audio_seconds: 2
+    imagination:
+      label: 1
+      pictorial_seconds: 4
+      orthographic_seconds: 4
+      audio_seconds: 4
+encoder:
+  conv_filters: [64, 128]
+  kernel_size: 3
+  d_model: 128
+  heads: 8
+  encoder_layers: 2
+  decoder_layers: 2
+  ffn_dim: 256
+  dropout: 0.1
+  optimizer: adam
+  learning_rate: 0.0001
+  weight_decay: 0
+  batch_size: 64
+  max_epochs: 350
+  validation_fraction: 0.10
+  validation_group: participant
+  early_stopping_patience: 50
+  early_stopping_min_delta: 0.0000001
+  scheduler_factor: 0.5
+  scheduler_patience: 10
+  scheduler_min_lr: 0.0000001
+  relative_mse_gate: 0.01
+  num_workers: 4
+  latent_storage_dtype: float16
+decoder:
+  filters: [64, 128, 256, 512]
+  kernel_size: 3
+  attention_kernel_size: 7
+  dropout: 0.5
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  batch_size: 64
+  max_epochs: 100
+  validation_fraction: 0.10
+  validation_group: participant
+  early_stopping_patience: 15
+  scheduler_factor: 0.5
+  scheduler_patience: 5
+  class_weight: balanced
+  decision_threshold: youden_j
+  num_workers: 4
+baselines:
+  enabled: true
+  models: [EEGNet, ConvNet, CapsNet, S3T, ConvNeXt, MTCA-CapsNet, Conformer, LMDA-Net, STCapsNet]
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  batch_size: 64
+  max_epochs: 100
+  early_stopping_patience: 15
+  class_weight: balanced
+  decision_threshold: youden_j
+geometry:
+  thresholds: [0.15, 0.25, 0.35, 0.45, 0.55, 0.65, 0.75, 0.85]
+  pruning_order: channel_index
+  prune_comparison: absolute_greater_than
+  cmo_stable_set: phase_intersection
+  overall_ssi: mean_modality_ssi
+  fixed_mixed_effects_threshold: 0.35
+statistics:
+  bootstrap_classification_resamples: 2000
+  bootstrap_trait_resamples: 5000
+  permutation_classification_resamples: 1000
+  permutation_trait_resamples: 5000
+  bootstrap_method: BCa
+  confidence_level: 0.95
+  fdr_method: benjamini_hochberg
+  fdr_q: 0.10
+  winsor_limits: [0.05, 0.05]
+  skipped_projection_quantile: 0.975
+figures:
+  dpi: 300
+  formats: [png, pdf, svg]
+  reference_subject_session: "3_3"
+  reference_threshold: 0.45
+  reconstruction_subject_session: "17_1"
+  reconstruction_concept: flower
+  tsne_latent_space_fold_subject: 3
+  tsne_per_subject_session: 1000
+  tsne_perplexity: 30
+  tsne_iterations: 1000
+compatibility:
+  classifier_input: full_128_by_128_latent_map
+  geometry_input: temporal_mean_l2_normalized_128_vector
+  loso_group: participant
+  reported_accuracy_unit: subject_session
+  reported_trait_unit: subject_session
+  cross_phase_target: concept
+pipeline:
+  stages: [download, preprocess, train-encoder, extract, decode, benchmark, analyze, figures, verify]

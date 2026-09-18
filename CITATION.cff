@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: If you use this software, cite the associated Applied Sciences article.
+title: Semantic Latent Geometry EEG Reproduction Pipeline
+type: software
+version: 1.0.0
+date-released: 2026-09-17
+license: MIT
+repository-code: https://github.com/HosseinAhmadi63/Semantic-Latent-Geometry-EEG
+authors:
+  - family-names: Ahmadi
+    given-names: Hossein
+    email: hossein.ahmadi@polito.it
+    orcid: https://orcid.org/0000-0002-3650-0280
+  - family-names: Impagnatiello
+    given-names: Martina
+    orcid: https://orcid.org/0009-0005-8491-9376
+  - family-names: Mesin
+    given-names: Luca
+    orcid: https://orcid.org/0000-0002-8239-2348
+preferred-citation:
+  type: article
+  title: Semantic Latent Geometry Reveals Imagination–Perception Structure in EEG
+  authors:
+    - family-names: Ahmadi
+      given-names: Hossein
+    - family-names: Impagnatiello
+      given-names: Martina
+    - family-names: Mesin
+      given-names: Luca
+  journal: Applied Sciences
+  year: 2026
+  volume: 16
+  issue: 2
+  start: "661"
+  doi: 10.3390/app16020661
+  url: https://doi.org/10.3390/app16020661

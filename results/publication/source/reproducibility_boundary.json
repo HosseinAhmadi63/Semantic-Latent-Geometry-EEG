@@ -1,0 +1,32 @@
+{
+  "article_doi": "10.3390/app16020661",
+  "dataset_doi": "10.18112/openneuro.ds004306.v1.0.1",
+  "paper_faithful_resolutions": {
+    "inner_validation": "next available participant in cyclic numeric order",
+    "classifier_input": "full Transformer time-by-feature map",
+    "geometry_input": "temporal mean followed by L2 normalization",
+    "greedy_pruning_order": "natural latent feature index",
+    "overall_ssi": "mean of modality SSI",
+    "cmo_stable_set": "intersection of perception and imagination survivors",
+    "cross_phase_target": "three-class semantic concept",
+    "primary_prediction_unit": "window",
+    "trait_compatibility_unit": "subject-session"
+  },
+  "not_disclosed_by_article": [
+    "source code and checkpoints",
+    "random seeds",
+    "inner validation assignment",
+    "classifier latent reshape",
+    "early-stopping patience",
+    "greedy pruning order",
+    "overall SSI aggregation",
+    "CMO phase aggregation",
+    "prediction aggregation unit"
+  ],
+  "separate_outputs": [
+    "published-reference values",
+    "paper-faithful executable reconstruction",
+    "participant-level corrected sensitivity",
+    "common-protocol baseline reruns"
+  ]
+}

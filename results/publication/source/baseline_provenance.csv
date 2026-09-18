@@ -1,0 +1,10 @@
+method,published_source,implementation_source,current_pipeline_status
+EEGNet,Applied Sciences 2026 supplement,Lawhern et al. 2018,implemented for common-protocol rerun
+ConvNet,Applied Sciences 2026 supplement,Schirrmeister et al. 2017,implemented for common-protocol rerun
+CapsNet,Applied Sciences 2026 supplement,Sabour et al. 2017,implemented for common-protocol rerun
+S3T,Applied Sciences 2026 supplement,Song et al. 2021,implemented for common-protocol rerun
+ConvNeXt,Applied Sciences 2026 supplement,Liu et al. 2022,implemented for common-protocol rerun
+MTCA-CapsNet,Applied Sciences 2026 supplement,Li et al. 2022,implemented for common-protocol rerun
+Conformer,Applied Sciences 2026 supplement,Song et al. 2023,implemented for common-protocol rerun
+LMDA-Net,Applied Sciences 2026 supplement,Miao et al. 2023,implemented for common-protocol rerun
+STCapsNet,Applied Sciences 2026 supplement,Huang et al. 2024,implemented for common-protocol rerun

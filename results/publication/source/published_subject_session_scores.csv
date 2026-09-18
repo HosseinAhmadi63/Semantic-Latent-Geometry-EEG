@@ -1,0 +1,451 @@
+method,modality,subject_session,score_percent,source
+EEGNet,pictorial,3_3,75,Applied Sciences 2026 supplement
+EEGNet,pictorial,8_3,74,Applied Sciences 2026 supplement
+EEGNet,pictorial,10_1,79,Applied Sciences 2026 supplement
+EEGNet,pictorial,11_1,76,Applied Sciences 2026 supplement
+EEGNet,pictorial,12_1,79,Applied Sciences 2026 supplement
+EEGNet,pictorial,12_2,78,Applied Sciences 2026 supplement
+EEGNet,pictorial,13_1,82,Applied Sciences 2026 supplement
+EEGNet,pictorial,14_1,78,Applied Sciences 2026 supplement
+EEGNet,pictorial,14_2,80,Applied Sciences 2026 supplement
+EEGNet,pictorial,15_1,86,Applied Sciences 2026 supplement
+EEGNet,pictorial,15_2,81,Applied Sciences 2026 supplement
+EEGNet,pictorial,16_1,80,Applied Sciences 2026 supplement
+EEGNet,pictorial,17_1,84,Applied Sciences 2026 supplement
+EEGNet,pictorial,18_1,74,Applied Sciences 2026 supplement
+EEGNet,pictorial,19_1,81,Applied Sciences 2026 supplement
+ConvNet,pictorial,3_3,79,Applied Sciences 2026 supplement
+ConvNet,pictorial,8_3,76,Applied Sciences 2026 supplement
+ConvNet,pictorial,10_1,88,Applied Sciences 2026 supplement
+ConvNet,pictorial,11_1,79,Applied Sciences 2026 supplement
+ConvNet,pictorial,12_1,83,Applied Sciences 2026 supplement
+ConvNet,pictorial,12_2,77,Applied Sciences 2026 supplement
+ConvNet,pictorial,13_1,90,Applied Sciences 2026 supplement
+ConvNet,pictorial,14_1,80,Applied Sciences 2026 supplement
+ConvNet,pictorial,14_2,80,Applied Sciences 2026 supplement
+ConvNet,pictorial,15_1,89,Applied Sciences 2026 supplement
+ConvNet,pictorial,15_2,89,Applied Sciences 2026 supplement
+ConvNet,pictorial,16_1,89,Applied Sciences 2026 supplement
+ConvNet,pictorial,17_1,91,Applied Sciences 2026 supplement
+ConvNet,pictorial,18_1,81,Applied Sciences 2026 supplement
+ConvNet,pictorial,19_1,87,Applied Sciences 2026 supplement
+CapsNet,pictorial,3_3,75,Applied Sciences 2026 supplement
+CapsNet,pictorial,8_3,73,Applied Sciences 2026 supplement
+CapsNet,pictorial,10_1,85,Applied Sciences 2026 supplement
+CapsNet,pictorial,11_1,83,Applied Sciences 2026 supplement
+CapsNet,pictorial,12_1,84,Applied Sciences 2026 supplement
+CapsNet,pictorial,12_2,78,Applied Sciences 2026 supplement
+CapsNet,pictorial,13_1,88,Applied Sciences 2026 supplement
+CapsNet,pictorial,14_1,78,Applied Sciences 2026 supplement
+CapsNet,pictorial,14_2,75,Applied Sciences 2026 supplement
+CapsNet,pictorial,15_1,97,Applied Sciences 2026 supplement
+CapsNet,pictorial,15_2,87,Applied Sciences 2026 supplement
+CapsNet,pictorial,16_1,89,Applied Sciences 2026 supplement
+CapsNet,pictorial,17_1,93,Applied Sciences 2026 supplement
+CapsNet,pictorial,18_1,80,Applied Sciences 2026 supplement
+CapsNet,pictorial,19_1,90,Applied Sciences 2026 supplement
+S3T,pictorial,3_3,70,Applied Sciences 2026 supplement
+S3T,pictorial,8_3,78,Applied Sciences 2026 supplement
+S3T,pictorial,10_1,83,Applied Sciences 2026 supplement
+S3T,pictorial,11_1,75,Applied Sciences 2026 supplement
+S3T,pictorial,12_1,78,Applied Sciences 2026 supplement
+S3T,pictorial,12_2,76,Applied Sciences 2026 supplement
+S3T,pictorial,13_1,95,Applied Sciences 2026 supplement
+S3T,pictorial,14_1,99,Applied Sciences 2026 supplement
+S3T,pictorial,14_2,98,Applied Sciences 2026 supplement
+S3T,pictorial,15_1,90,Applied Sciences 2026 supplement
+S3T,pictorial,15_2,90,Applied Sciences 2026 supplement
+S3T,pictorial,16_1,87,Applied Sciences 2026 supplement
+S3T,pictorial,17_1,94,Applied Sciences 2026 supplement
+S3T,pictorial,18_1,83,Applied Sciences 2026 supplement
+S3T,pictorial,19_1,99,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,3_3,84,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,8_3,80,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,10_1,93,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,11_1,88,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,12_1,92,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,12_2,90,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,13_1,97,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,14_1,82,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,14_2,87,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,15_1,99,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,15_2,94,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,16_1,92,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,17_1,97,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,18_1,87,Applied Sciences 2026 supplement
+ConvNeXt,pictorial,19_1,91,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,3_3,88,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,8_3,80,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,10_1,96,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,11_1,85,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,12_1,86,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,12_2,89,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,13_1,92,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,14_1,88,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,14_2,95,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,15_1,100,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,15_2,92,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,16_1,90,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,17_1,95,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,18_1,86,Applied Sciences 2026 supplement
+MTCA-CapsNet,pictorial,19_1,100,Applied Sciences 2026 supplement
+Conformer,pictorial,3_3,81,Applied Sciences 2026 supplement
+Conformer,pictorial,8_3,74,Applied Sciences 2026 supplement
+Conformer,pictorial,10_1,93,Applied Sciences 2026 supplement
+Conformer,pictorial,11_1,86,Applied Sciences 2026 supplement
+Conformer,pictorial,12_1,82,Applied Sciences 2026 supplement
+Conformer,pictorial,12_2,89,Applied Sciences 2026 supplement
+Conformer,pictorial,13_1,94,Applied Sciences 2026 supplement
+Conformer,pictorial,14_1,87,Applied Sciences 2026 supplement
+Conformer,pictorial,14_2,91,Applied Sciences 2026 supplement
+Conformer,pictorial,15_1,98,Applied Sciences 2026 supplement
+Conformer,pictorial,15_2,94,Applied Sciences 2026 supplement
+Conformer,pictorial,16_1,89,Applied Sciences 2026 supplement
+Conformer,pictorial,17_1,95,Applied Sciences 2026 supplement
+Conformer,pictorial,18_1,85,Applied Sciences 2026 supplement
+Conformer,pictorial,19_1,92,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,3_3,80,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,8_3,80,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,10_1,93,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,11_1,88,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,12_1,88,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,12_2,88,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,13_1,95,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,14_1,92,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,14_2,95,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,15_1,99,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,15_2,96,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,16_1,89,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,17_1,97,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,18_1,92,Applied Sciences 2026 supplement
+LMDA-Net,pictorial,19_1,100,Applied Sciences 2026 supplement
+STCapsNet,pictorial,3_3,87,Applied Sciences 2026 supplement
+STCapsNet,pictorial,8_3,82,Applied Sciences 2026 supplement
+STCapsNet,pictorial,10_1,95,Applied Sciences 2026 supplement
+STCapsNet,pictorial,11_1,92,Applied Sciences 2026 supplement
+STCapsNet,pictorial,12_1,92,Applied Sciences 2026 supplement
+STCapsNet,pictorial,12_2,93,Applied Sciences 2026 supplement
+STCapsNet,pictorial,13_1,100,Applied Sciences 2026 supplement
+STCapsNet,pictorial,14_1,99,Applied Sciences 2026 supplement
+STCapsNet,pictorial,14_2,100,Applied Sciences 2026 supplement
+STCapsNet,pictorial,15_1,100,Applied Sciences 2026 supplement
+STCapsNet,pictorial,15_2,97,Applied Sciences 2026 supplement
+STCapsNet,pictorial,16_1,94,Applied Sciences 2026 supplement
+STCapsNet,pictorial,17_1,100,Applied Sciences 2026 supplement
+STCapsNet,pictorial,18_1,92,Applied Sciences 2026 supplement
+STCapsNet,pictorial,19_1,100,Applied Sciences 2026 supplement
+This study,pictorial,3_3,98,Applied Sciences 2026 supplement
+This study,pictorial,8_3,95,Applied Sciences 2026 supplement
+This study,pictorial,10_1,96,Applied Sciences 2026 supplement
+This study,pictorial,11_1,97,Applied Sciences 2026 supplement
+This study,pictorial,12_1,97,Applied Sciences 2026 supplement
+This study,pictorial,12_2,98,Applied Sciences 2026 supplement
+This study,pictorial,13_1,97,Applied Sciences 2026 supplement
+This study,pictorial,14_1,96,Applied Sciences 2026 supplement
+This study,pictorial,14_2,97,Applied Sciences 2026 supplement
+This study,pictorial,15_1,97,Applied Sciences 2026 supplement
+This study,pictorial,15_2,97,Applied Sciences 2026 supplement
+This study,pictorial,16_1,96,Applied Sciences 2026 supplement
+This study,pictorial,17_1,97,Applied Sciences 2026 supplement
+This study,pictorial,18_1,97,Applied Sciences 2026 supplement
+This study,pictorial,19_1,99,Applied Sciences 2026 supplement
+EEGNet,orthographic,3_3,72,Applied Sciences 2026 supplement
+EEGNet,orthographic,8_3,78,Applied Sciences 2026 supplement
+EEGNet,orthographic,10_1,79,Applied Sciences 2026 supplement
+EEGNet,orthographic,11_1,76,Applied Sciences 2026 supplement
+EEGNet,orthographic,12_1,78,Applied Sciences 2026 supplement
+EEGNet,orthographic,12_2,75,Applied Sciences 2026 supplement
+EEGNet,orthographic,13_1,81,Applied Sciences 2026 supplement
+EEGNet,orthographic,14_1,71,Applied Sciences 2026 supplement
+EEGNet,orthographic,14_2,74,Applied Sciences 2026 supplement
+EEGNet,orthographic,15_1,80,Applied Sciences 2026 supplement
+EEGNet,orthographic,15_2,79,Applied Sciences 2026 supplement
+EEGNet,orthographic,16_1,82,Applied Sciences 2026 supplement
+EEGNet,orthographic,17_1,87,Applied Sciences 2026 supplement
+EEGNet,orthographic,18_1,71,Applied Sciences 2026 supplement
+EEGNet,orthographic,19_1,83,Applied Sciences 2026 supplement
+ConvNet,orthographic,3_3,71,Applied Sciences 2026 supplement
+ConvNet,orthographic,8_3,73,Applied Sciences 2026 supplement
+ConvNet,orthographic,10_1,80,Applied Sciences 2026 supplement
+ConvNet,orthographic,11_1,75,Applied Sciences 2026 supplement
+ConvNet,orthographic,12_1,81,Applied Sciences 2026 supplement
+ConvNet,orthographic,12_2,76,Applied Sciences 2026 supplement
+ConvNet,orthographic,13_1,93,Applied Sciences 2026 supplement
+ConvNet,orthographic,14_1,74,Applied Sciences 2026 supplement
+ConvNet,orthographic,14_2,81,Applied Sciences 2026 supplement
+ConvNet,orthographic,15_1,85,Applied Sciences 2026 supplement
+ConvNet,orthographic,15_2,85,Applied Sciences 2026 supplement
+ConvNet,orthographic,16_1,90,Applied Sciences 2026 supplement
+ConvNet,orthographic,17_1,92,Applied Sciences 2026 supplement
+ConvNet,orthographic,18_1,77,Applied Sciences 2026 supplement
+ConvNet,orthographic,19_1,83,Applied Sciences 2026 supplement
+CapsNet,orthographic,3_3,74,Applied Sciences 2026 supplement
+CapsNet,orthographic,8_3,75,Applied Sciences 2026 supplement
+CapsNet,orthographic,10_1,84,Applied Sciences 2026 supplement
+CapsNet,orthographic,11_1,78,Applied Sciences 2026 supplement
+CapsNet,orthographic,12_1,83,Applied Sciences 2026 supplement
+CapsNet,orthographic,12_2,80,Applied Sciences 2026 supplement
+CapsNet,orthographic,13_1,80,Applied Sciences 2026 supplement
+CapsNet,orthographic,14_1,80,Applied Sciences 2026 supplement
+CapsNet,orthographic,14_2,82,Applied Sciences 2026 supplement
+CapsNet,orthographic,15_1,90,Applied Sciences 2026 supplement
+CapsNet,orthographic,15_2,86,Applied Sciences 2026 supplement
+CapsNet,orthographic,16_1,88,Applied Sciences 2026 supplement
+CapsNet,orthographic,17_1,96,Applied Sciences 2026 supplement
+CapsNet,orthographic,18_1,79,Applied Sciences 2026 supplement
+CapsNet,orthographic,19_1,83,Applied Sciences 2026 supplement
+S3T,orthographic,3_3,71,Applied Sciences 2026 supplement
+S3T,orthographic,8_3,75,Applied Sciences 2026 supplement
+S3T,orthographic,10_1,80,Applied Sciences 2026 supplement
+S3T,orthographic,11_1,64,Applied Sciences 2026 supplement
+S3T,orthographic,12_1,78,Applied Sciences 2026 supplement
+S3T,orthographic,12_2,82,Applied Sciences 2026 supplement
+S3T,orthographic,13_1,96,Applied Sciences 2026 supplement
+S3T,orthographic,14_1,94,Applied Sciences 2026 supplement
+S3T,orthographic,14_2,91,Applied Sciences 2026 supplement
+S3T,orthographic,15_1,82,Applied Sciences 2026 supplement
+S3T,orthographic,15_2,85,Applied Sciences 2026 supplement
+S3T,orthographic,16_1,87,Applied Sciences 2026 supplement
+S3T,orthographic,17_1,94,Applied Sciences 2026 supplement
+S3T,orthographic,18_1,87,Applied Sciences 2026 supplement
+S3T,orthographic,19_1,99,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,3_3,76,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,8_3,76,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,10_1,85,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,11_1,93,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,12_1,89,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,12_2,84,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,13_1,95,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,14_1,77,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,14_2,88,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,15_1,95,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,15_2,92,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,16_1,90,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,17_1,98,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,18_1,85,Applied Sciences 2026 supplement
+ConvNeXt,orthographic,19_1,86,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,3_3,78,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,8_3,84,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,10_1,87,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,11_1,90,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,12_1,82,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,12_2,86,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,13_1,92,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,14_1,93,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,14_2,94,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,15_1,100,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,15_2,90,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,16_1,89,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,17_1,98,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,18_1,86,Applied Sciences 2026 supplement
+MTCA-CapsNet,orthographic,19_1,98,Applied Sciences 2026 supplement
+Conformer,orthographic,3_3,70,Applied Sciences 2026 supplement
+Conformer,orthographic,8_3,73,Applied Sciences 2026 supplement
+Conformer,orthographic,10_1,84,Applied Sciences 2026 supplement
+Conformer,orthographic,11_1,87,Applied Sciences 2026 supplement
+Conformer,orthographic,12_1,84,Applied Sciences 2026 supplement
+Conformer,orthographic,12_2,86,Applied Sciences 2026 supplement
+Conformer,orthographic,13_1,96,Applied Sciences 2026 supplement
+Conformer,orthographic,14_1,89,Applied Sciences 2026 supplement
+Conformer,orthographic,14_2,84,Applied Sciences 2026 supplement
+Conformer,orthographic,15_1,96,Applied Sciences 2026 supplement
+Conformer,orthographic,15_2,92,Applied Sciences 2026 supplement
+Conformer,orthographic,16_1,91,Applied Sciences 2026 supplement
+Conformer,orthographic,17_1,96,Applied Sciences 2026 supplement
+Conformer,orthographic,18_1,80,Applied Sciences 2026 supplement
+Conformer,orthographic,19_1,80,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,3_3,74,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,8_3,76,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,10_1,89,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,11_1,89,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,12_1,84,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,12_2,84,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,13_1,97,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,14_1,91,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,14_2,90,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,15_1,97,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,15_2,93,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,16_1,89,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,17_1,100,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,18_1,89,Applied Sciences 2026 supplement
+LMDA-Net,orthographic,19_1,100,Applied Sciences 2026 supplement
+STCapsNet,orthographic,3_3,81,Applied Sciences 2026 supplement
+STCapsNet,orthographic,8_3,81,Applied Sciences 2026 supplement
+STCapsNet,orthographic,10_1,91,Applied Sciences 2026 supplement
+STCapsNet,orthographic,11_1,95,Applied Sciences 2026 supplement
+STCapsNet,orthographic,12_1,89,Applied Sciences 2026 supplement
+STCapsNet,orthographic,12_2,92,Applied Sciences 2026 supplement
+STCapsNet,orthographic,13_1,100,Applied Sciences 2026 supplement
+STCapsNet,orthographic,14_1,97,Applied Sciences 2026 supplement
+STCapsNet,orthographic,14_2,98,Applied Sciences 2026 supplement
+STCapsNet,orthographic,15_1,99,Applied Sciences 2026 supplement
+STCapsNet,orthographic,15_2,95,Applied Sciences 2026 supplement
+STCapsNet,orthographic,16_1,92,Applied Sciences 2026 supplement
+STCapsNet,orthographic,17_1,100,Applied Sciences 2026 supplement
+STCapsNet,orthographic,18_1,89,Applied Sciences 2026 supplement
+STCapsNet,orthographic,19_1,100,Applied Sciences 2026 supplement
+This study,orthographic,3_3,94,Applied Sciences 2026 supplement
+This study,orthographic,8_3,96,Applied Sciences 2026 supplement
+This study,orthographic,10_1,96,Applied Sciences 2026 supplement
+This study,orthographic,11_1,98,Applied Sciences 2026 supplement
+This study,orthographic,12_1,97,Applied Sciences 2026 supplement
+This study,orthographic,12_2,97,Applied Sciences 2026 supplement
+This study,orthographic,13_1,96,Applied Sciences 2026 supplement
+This study,orthographic,14_1,97,Applied Sciences 2026 supplement
+This study,orthographic,14_2,98,Applied Sciences 2026 supplement
+This study,orthographic,15_1,97,Applied Sciences 2026 supplement
+This study,orthographic,15_2,95,Applied Sciences 2026 supplement
+This study,orthographic,16_1,96,Applied Sciences 2026 supplement
+This study,orthographic,17_1,95,Applied Sciences 2026 supplement
+This study,orthographic,18_1,97,Applied Sciences 2026 supplement
+This study,orthographic,19_1,96,Applied Sciences 2026 supplement
+EEGNet,audio,3_3,57,Applied Sciences 2026 supplement
+EEGNet,audio,8_3,59,Applied Sciences 2026 supplement
+EEGNet,audio,10_1,61,Applied Sciences 2026 supplement
+EEGNet,audio,11_1,63,Applied Sciences 2026 supplement
+EEGNet,audio,12_1,63,Applied Sciences 2026 supplement
+EEGNet,audio,12_2,64,Applied Sciences 2026 supplement
+EEGNet,audio,13_1,62,Applied Sciences 2026 supplement
+EEGNet,audio,14_1,68,Applied Sciences 2026 supplement
+EEGNet,audio,14_2,61,Applied Sciences 2026 supplement
+EEGNet,audio,15_1,71,Applied Sciences 2026 supplement
+EEGNet,audio,15_2,62,Applied Sciences 2026 supplement
+EEGNet,audio,16_1,63,Applied Sciences 2026 supplement
+EEGNet,audio,17_1,64,Applied Sciences 2026 supplement
+EEGNet,audio,18_1,72,Applied Sciences 2026 supplement
+EEGNet,audio,19_1,63.3,Applied Sciences 2026 supplement
+ConvNet,audio,3_3,62,Applied Sciences 2026 supplement
+ConvNet,audio,8_3,58,Applied Sciences 2026 supplement
+ConvNet,audio,10_1,60,Applied Sciences 2026 supplement
+ConvNet,audio,11_1,61,Applied Sciences 2026 supplement
+ConvNet,audio,12_1,64,Applied Sciences 2026 supplement
+ConvNet,audio,12_2,63,Applied Sciences 2026 supplement
+ConvNet,audio,13_1,63,Applied Sciences 2026 supplement
+ConvNet,audio,14_1,66,Applied Sciences 2026 supplement
+ConvNet,audio,14_2,65,Applied Sciences 2026 supplement
+ConvNet,audio,15_1,70,Applied Sciences 2026 supplement
+ConvNet,audio,15_2,60,Applied Sciences 2026 supplement
+ConvNet,audio,16_1,75,Applied Sciences 2026 supplement
+ConvNet,audio,17_1,64,Applied Sciences 2026 supplement
+ConvNet,audio,18_1,67,Applied Sciences 2026 supplement
+ConvNet,audio,19_1,63,Applied Sciences 2026 supplement
+CapsNet,audio,3_3,73,Applied Sciences 2026 supplement
+CapsNet,audio,8_3,69,Applied Sciences 2026 supplement
+CapsNet,audio,10_1,71,Applied Sciences 2026 supplement
+CapsNet,audio,11_1,74,Applied Sciences 2026 supplement
+CapsNet,audio,12_1,71,Applied Sciences 2026 supplement
+CapsNet,audio,12_2,70,Applied Sciences 2026 supplement
+CapsNet,audio,13_1,72,Applied Sciences 2026 supplement
+CapsNet,audio,14_1,70,Applied Sciences 2026 supplement
+CapsNet,audio,14_2,66,Applied Sciences 2026 supplement
+CapsNet,audio,15_1,71,Applied Sciences 2026 supplement
+CapsNet,audio,15_2,70,Applied Sciences 2026 supplement
+CapsNet,audio,16_1,73,Applied Sciences 2026 supplement
+CapsNet,audio,17_1,74,Applied Sciences 2026 supplement
+CapsNet,audio,18_1,73,Applied Sciences 2026 supplement
+CapsNet,audio,19_1,76,Applied Sciences 2026 supplement
+S3T,audio,3_3,73,Applied Sciences 2026 supplement
+S3T,audio,8_3,67,Applied Sciences 2026 supplement
+S3T,audio,10_1,71,Applied Sciences 2026 supplement
+S3T,audio,11_1,67,Applied Sciences 2026 supplement
+S3T,audio,12_1,70,Applied Sciences 2026 supplement
+S3T,audio,12_2,67,Applied Sciences 2026 supplement
+S3T,audio,13_1,69,Applied Sciences 2026 supplement
+S3T,audio,14_1,69,Applied Sciences 2026 supplement
+S3T,audio,14_2,64,Applied Sciences 2026 supplement
+S3T,audio,15_1,68,Applied Sciences 2026 supplement
+S3T,audio,15_2,74,Applied Sciences 2026 supplement
+S3T,audio,16_1,75,Applied Sciences 2026 supplement
+S3T,audio,17_1,78,Applied Sciences 2026 supplement
+S3T,audio,18_1,65,Applied Sciences 2026 supplement
+S3T,audio,19_1,83,Applied Sciences 2026 supplement
+ConvNeXt,audio,3_3,70,Applied Sciences 2026 supplement
+ConvNeXt,audio,8_3,73,Applied Sciences 2026 supplement
+ConvNeXt,audio,10_1,74,Applied Sciences 2026 supplement
+ConvNeXt,audio,11_1,77,Applied Sciences 2026 supplement
+ConvNeXt,audio,12_1,72,Applied Sciences 2026 supplement
+ConvNeXt,audio,12_2,71,Applied Sciences 2026 supplement
+ConvNeXt,audio,13_1,78,Applied Sciences 2026 supplement
+ConvNeXt,audio,14_1,71,Applied Sciences 2026 supplement
+ConvNeXt,audio,14_2,72,Applied Sciences 2026 supplement
+ConvNeXt,audio,15_1,81,Applied Sciences 2026 supplement
+ConvNeXt,audio,15_2,75,Applied Sciences 2026 supplement
+ConvNeXt,audio,16_1,80,Applied Sciences 2026 supplement
+ConvNeXt,audio,17_1,83,Applied Sciences 2026 supplement
+ConvNeXt,audio,18_1,69,Applied Sciences 2026 supplement
+ConvNeXt,audio,19_1,86,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,3_3,77,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,8_3,69,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,10_1,72,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,11_1,75,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,12_1,76,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,12_2,69,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,13_1,76,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,14_1,68,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,14_2,72,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,15_1,80,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,15_2,78,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,16_1,80,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,17_1,82,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,18_1,74,Applied Sciences 2026 supplement
+MTCA-CapsNet,audio,19_1,89,Applied Sciences 2026 supplement
+Conformer,audio,3_3,69,Applied Sciences 2026 supplement
+Conformer,audio,8_3,66,Applied Sciences 2026 supplement
+Conformer,audio,10_1,70,Applied Sciences 2026 supplement
+Conformer,audio,11_1,66,Applied Sciences 2026 supplement
+Conformer,audio,12_1,73,Applied Sciences 2026 supplement
+Conformer,audio,12_2,68,Applied Sciences 2026 supplement
+Conformer,audio,13_1,77,Applied Sciences 2026 supplement
+Conformer,audio,14_1,67,Applied Sciences 2026 supplement
+Conformer,audio,14_2,69,Applied Sciences 2026 supplement
+Conformer,audio,15_1,78,Applied Sciences 2026 supplement
+Conformer,audio,15_2,74,Applied Sciences 2026 supplement
+Conformer,audio,16_1,77,Applied Sciences 2026 supplement
+Conformer,audio,17_1,83,Applied Sciences 2026 supplement
+Conformer,audio,18_1,69,Applied Sciences 2026 supplement
+Conformer,audio,19_1,78,Applied Sciences 2026 supplement
+LMDA-Net,audio,3_3,70,Applied Sciences 2026 supplement
+LMDA-Net,audio,8_3,71,Applied Sciences 2026 supplement
+LMDA-Net,audio,10_1,70,Applied Sciences 2026 supplement
+LMDA-Net,audio,11_1,74,Applied Sciences 2026 supplement
+LMDA-Net,audio,12_1,74,Applied Sciences 2026 supplement
+LMDA-Net,audio,12_2,71,Applied Sciences 2026 supplement
+LMDA-Net,audio,13_1,79,Applied Sciences 2026 supplement
+LMDA-Net,audio,14_1,70,Applied Sciences 2026 supplement
+LMDA-Net,audio,14_2,72,Applied Sciences 2026 supplement
+LMDA-Net,audio,15_1,76,Applied Sciences 2026 supplement
+LMDA-Net,audio,15_2,72,Applied Sciences 2026 supplement
+LMDA-Net,audio,16_1,78,Applied Sciences 2026 supplement
+LMDA-Net,audio,17_1,83,Applied Sciences 2026 supplement
+LMDA-Net,audio,18_1,71,Applied Sciences 2026 supplement
+LMDA-Net,audio,19_1,83,Applied Sciences 2026 supplement
+STCapsNet,audio,3_3,76,Applied Sciences 2026 supplement
+STCapsNet,audio,8_3,74,Applied Sciences 2026 supplement
+STCapsNet,audio,10_1,77,Applied Sciences 2026 supplement
+STCapsNet,audio,11_1,77,Applied Sciences 2026 supplement
+STCapsNet,audio,12_1,76,Applied Sciences 2026 supplement
+STCapsNet,audio,12_2,73,Applied Sciences 2026 supplement
+STCapsNet,audio,13_1,81,Applied Sciences 2026 supplement
+STCapsNet,audio,14_1,76,Applied Sciences 2026 supplement
+STCapsNet,audio,14_2,75,Applied Sciences 2026 supplement
+STCapsNet,audio,15_1,82,Applied Sciences 2026 supplement
+STCapsNet,audio,15_2,81,Applied Sciences 2026 supplement
+STCapsNet,audio,16_1,81,Applied Sciences 2026 supplement
+STCapsNet,audio,17_1,87,Applied Sciences 2026 supplement
+STCapsNet,audio,18_1,76,Applied Sciences 2026 supplement
+STCapsNet,audio,19_1,94,Applied Sciences 2026 supplement
+This study,audio,3_3,88,Applied Sciences 2026 supplement
+This study,audio,8_3,86,Applied Sciences 2026 supplement
+This study,audio,10_1,87,Applied Sciences 2026 supplement
+This study,audio,11_1,84,Applied Sciences 2026 supplement
+This study,audio,12_1,89,Applied Sciences 2026 supplement
+This study,audio,12_2,89,Applied Sciences 2026 supplement
+This study,audio,13_1,90,Applied Sciences 2026 supplement
+This study,audio,14_1,88,Applied Sciences 2026 supplement
+This study,audio,14_2,91,Applied Sciences 2026 supplement
+This study,audio,15_1,89,Applied Sciences 2026 supplement
+This study,audio,15_2,90,Applied Sciences 2026 supplement
+This study,audio,16_1,89,Applied Sciences 2026 supplement
+This study,audio,17_1,92,Applied Sciences 2026 supplement
+This study,audio,18_1,93,Applied Sciences 2026 supplement
+This study,audio,19_1,88,Applied Sciences 2026 supplement

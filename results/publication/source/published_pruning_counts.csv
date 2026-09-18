@@ -1,0 +1,7 @@
+subject_session,threshold,phase,modality,n_features,n_retained
+3_3,0.45,imagination,audio,128,21
+3_3,0.45,imagination,orthographic,128,21
+3_3,0.45,imagination,pictorial,128,19
+3_3,0.45,perception,audio,128,13
+3_3,0.45,perception,orthographic,128,22
+3_3,0.45,perception,pictorial,128,17

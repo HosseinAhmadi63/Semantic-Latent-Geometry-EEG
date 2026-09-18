@@ -1,0 +1,80 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-latent-geometry-eeg"
+version = "1.0.0"
+description = "Complete reproduction pipeline for semantic latent geometry in imagination-perception EEG"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = {text = "MIT"}
+authors = [
+  {name = "Hossein Ahmadi", email = "hossein.ahmadi@polito.it"},
+  {name = "Martina Impagnatiello"},
+  {name = "Luca Mesin"},
+]
+keywords = ["EEG", "BCI", "semantic representation", "imagination", "perception", "latent geometry", "Transformer"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+  "joblib>=1.5,<2",
+  "matplotlib>=3.10,<4",
+  "mne>=1.10,<1.12",
+  "numpy>=2.2,<3",
+  "openneuro-py>=2026.7,<2027",
+  "pandas>=2.2,<3",
+  "PyYAML>=6,<7",
+  "scikit-learn>=1.6,<1.8",
+  "scipy>=1.15,<2",
+  "seaborn>=0.13,<1",
+  "statsmodels>=0.14,<1",
+  "torch>=2.7,<3",
+  "tqdm>=4.67,<5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "ruff>=0.11,<1"]
+
+[project.scripts]
+slg-eeg = "slg_eeg.cli:main"
+
+[project.urls]
+Article = "https://doi.org/10.3390/app16020661"
+Repository = "https://github.com/HosseinAhmadi63/Semantic-Latent-Geometry-EEG"
+Dataset = "https://openneuro.org/datasets/ds004306/versions/1.0.1"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+slg_eeg = ["py.typed"]
+
+[tool.pytest.ini_options]
+addopts = "-ra -q"
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"main.py" = ["E402"]
+"scripts/*.py" = ["E402"]

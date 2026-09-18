@@ -1,0 +1,148 @@
+project:
+  name: Semantic Latent Geometry EEG Smoke
+  package: slg_eeg
+  version: 1.0.0
+  profile: smoke
+  repository: https://github.com/HosseinAhmadi63/Semantic-Latent-Geometry-EEG
+  article:
+    title: Semantic Latent Geometry Reveals Imagination-Perception Structure in EEG
+    authors: [Hossein Ahmadi, Martina Impagnatiello, Luca Mesin]
+    journal: Applied Sciences
+    year: 2026
+    volume: 16
+    issue: 2
+    article_number: 661
+    doi: 10.3390/app16020661
+seed: 7
+device: cpu
+deterministic: true
+paths:
+  data_raw: data/smoke/raw
+  data_processed: data/smoke/processed
+  runs: results/smoke/runs
+  publication_source: results/publication/source
+  publication_generated: results/smoke/generated
+  verification: results/smoke/verification
+dataset:
+  source: synthetic
+  accession: synthetic
+  snapshot: 1.0.0
+  doi: synthetic
+  include: [synthetic]
+  object_manifest: data/openneuro_preprocessed_manifest.csv
+  expected_eeg_channels: 8
+  synthetic_trials_per_condition: 3
+  recordings:
+    - {subject: 1, session: 1, subject_session: "1_1"}
+    - {subject: 2, session: 1, subject_session: "2_1"}
+    - {subject: 3, session: 1, subject_session: "3_1"}
+preprocessing:
+  sampling_rate_hz: 16
+  lowpass_hz: 7
+  filter_method: fir
+  filter_phase: zero-double
+  window_seconds: 1
+  overlap_fraction: 0.5
+  gaussian_noise_std: 0.001
+  normalization: train_fold_channel_zscore
+  phases:
+    perception:
+      label: 0
+      pictorial_seconds: 1
+      orthographic_seconds: 1
+      audio_seconds: 1
+    imagination:
+      label: 1
+      pictorial_seconds: 1
+      orthographic_seconds: 1
+      audio_seconds: 1
+encoder:
+  conv_filters: [8, 16]
+  kernel_size: 3
+  d_model: 16
+  heads: 4
+  encoder_layers: 1
+  decoder_layers: 1
+  ffn_dim: 32
+  dropout: 0
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0
+  batch_size: 8
+  max_epochs: 1
+  validation_fraction: 0.20
+  validation_group: participant
+  early_stopping_patience: 1
+  early_stopping_min_delta: 0
+  scheduler_factor: 0.5
+  scheduler_patience: 1
+  scheduler_min_lr: 0.000001
+  relative_mse_gate: 10
+  num_workers: 0
+  latent_storage_dtype: float32
+decoder:
+  filters: [4, 8, 16, 32]
+  kernel_size: 3
+  attention_kernel_size: 3
+  dropout: 0.1
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0
+  batch_size: 8
+  max_epochs: 1
+  validation_fraction: 0.20
+  validation_group: participant
+  early_stopping_patience: 1
+  scheduler_factor: 0.5
+  scheduler_patience: 1
+  class_weight: balanced
+  decision_threshold: youden_j
+  num_workers: 0
+baselines:
+  enabled: false
+  models: [EEGNet]
+  learning_rate: 0.001
+  weight_decay: 0
+  batch_size: 8
+  max_epochs: 1
+  early_stopping_patience: 1
+  class_weight: balanced
+  decision_threshold: youden_j
+geometry:
+  thresholds: [0.15, 0.35, 0.55, 0.75]
+  pruning_order: channel_index
+  prune_comparison: absolute_greater_than
+  cmo_stable_set: phase_intersection
+  overall_ssi: mean_modality_ssi
+  fixed_mixed_effects_threshold: 0.35
+statistics:
+  bootstrap_classification_resamples: 20
+  bootstrap_trait_resamples: 20
+  permutation_classification_resamples: 20
+  permutation_trait_resamples: 20
+  bootstrap_method: percentile
+  confidence_level: 0.95
+  fdr_method: benjamini_hochberg
+  fdr_q: 0.10
+  winsor_limits: [0.05, 0.05]
+  skipped_projection_quantile: 0.975
+figures:
+  dpi: 100
+  formats: [png]
+  reference_subject_session: "1_1"
+  reference_threshold: 0.35
+  reconstruction_subject_session: "1_1"
+  reconstruction_concept: flower
+  tsne_latent_space_fold_subject: 1
+  tsne_per_subject_session: 20
+  tsne_perplexity: 5
+  tsne_iterations: 250
+compatibility:
+  classifier_input: full_latent_map
+  geometry_input: temporal_mean_l2_normalized_vector
+  loso_group: participant
+  reported_accuracy_unit: subject_session
+  reported_trait_unit: subject_session
+  cross_phase_target: concept
+pipeline:
+  stages: [preprocess, train-encoder, extract, decode, analyze, figures, verify]

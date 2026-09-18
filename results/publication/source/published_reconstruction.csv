@@ -1,0 +1,4 @@
+subject_session,concept,modality,mse
+17_1,flower,audio,0.0029
+17_1,flower,pictorial,0.0026
+17_1,flower,orthographic,0.0034
