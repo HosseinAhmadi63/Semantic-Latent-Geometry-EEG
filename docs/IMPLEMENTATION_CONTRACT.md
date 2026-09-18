@@ -1,6 +1,6 @@
-# Executable implementation contract
+# Executable implementation 
 
-This document records the exact choices used to turn the article and supplement into a deterministic program. Published values are never overwritten by reproduced values.
+This document records the exact choices used to turn the article and supplement into a deterministic program. 
 
 ## Data unit and folds
 
@@ -27,8 +27,6 @@ Windows are 128 samples with a 64-sample hop. Channel means and standard deviati
 The public pipeline passes `[batch, 128 samples, 124 channels]`; the encoder transposes it internally to channels-first form. It applies Conv1d layers with 64 and 128 channels, kernel 3, same padding, ReLU, LayerNorm, linear projection, sinusoidal position encoding, and two post-normalized Transformer encoder layers with eight heads, width 128, FFN width 256, and dropout 0.1.
 
 The symmetric decoder applies two Transformer layers, a width-128 projection, ConvTranspose1d layers with 128 and 64 channels, LayerNorm, and a linear Conv1d output to 124 channels. It minimizes MSE with Adam at `1e-4`, ReduceLROnPlateau, and early stopping. A new autoencoder is initialized in every outer fold.
-
-The article reports an example stopping point at epoch 302 of a 350-epoch budget but does not state patience. The fixed executable values are `max_epochs: 350`, early-stopping patience 50, scheduler patience 10, scheduler factor 0.5, and minimum learning rate `1e-7`.
 
 ## Phase classifier
 
