@@ -111,24 +111,6 @@ results/runs/paper/
 
 Publication figures are written to `results/publication/generated`. Source values transcribed from the article and supplement remain immutable in `results/publication/source`.
 
-## Reproduction contract
-
-The article leaves several executable details unstated. This repository fixes them once in `configs/paper.yaml`:
-
-- the inner validation participant is selected deterministically and never shares a participant or overlapping trial with optimizer training;
-- the classifier consumes the full Transformer `128 × 128` map, while geometry uses its temporal mean followed by ℓ2 normalization;
-- feature pruning follows natural latent-feature order;
-- overall SSI is the arithmetic mean of modality SSI values;
-- the CMO stable set is the intersection of perception and imagination survivors before modality-pair Jaccard overlap;
-- the undefined binary cross-phase operation is implemented as three-class concept transfer across phase;
-- trait statistics are exported both in the paper-compatible 13 session-row form and the independent 10-participant form.
-
-The original source code, checkpoints, seeds, and several training choices were not released, so exact numerical identity with the reported learned values cannot be guaranteed. The repository preserves every reported value separately and makes the complete executable reconstruction deterministic.
-
-The code follows the published pruning equation. Under that equation, larger `τ` retains at least as many features as smaller `τ`, and positive SSI means imagination retains more features than perception.
-
-The published comparator values are retained as literature references. The repository also trains all named architectures under one common participant-level LOSO protocol; those new benchmark results are stored separately. See [docs/IMPLEMENTATION_CONTRACT.md](docs/IMPLEMENTATION_CONTRACT.md) for the full paper-to-code specification.
-
 ## Data
 
 - Dataset: https://openneuro.org/datasets/ds004306/versions/1.0.1
